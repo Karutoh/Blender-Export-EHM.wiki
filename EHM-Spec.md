@@ -13,8 +13,8 @@
 
 ### Mesh Data
 
-> 2. **Name Count** - 8 Bytes | Unsigned Long
+> 1. **Name Count** - 8 Bytes | Unsigned Long
 
-> 3. **Name** - 1 Byte(s) | UTF-8 String
+> 2. **Name** - 1 Byte(s) | UTF-8 String
 
-> 4. 
+> 3. 
