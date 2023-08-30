@@ -11,10 +11,10 @@
 ## Mesh Array
 1. **Count** - 8 Bytes | Unsigned Long
 
-2. ### Mesh Data
+### Mesh Data
 
-> 1. **Name Count** - 8 Bytes | Unsigned Long
+> 2. **Name Count** - 8 Bytes | Unsigned Long
 
-> 2. **Name** - 1 Byte(s) | UTF-8 String
+> 3. **Name** - 1 Byte(s) | UTF-8 String
 
-> 3. 
+> 4. 
